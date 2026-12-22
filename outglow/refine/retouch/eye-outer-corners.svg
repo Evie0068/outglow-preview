@@ -1,0 +1,7 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="32*32/Eye_Outer_Corners">
+<path id="Contour" d="M3.55 16C9.71667 8.29167 15.8833 8.29167 22.05 16C15.8833 23.7083 9.71667 23.7083 3.55 16Z" stroke-width="1.2" stroke-linejoin="bevel" stroke="#151413"/>
+<path id="Detail 1" d="M15.9 16C15.9 17.7121 14.5121 19.1 12.8 19.1C11.0879 19.1 9.7 17.7121 9.7 16C9.7 14.2879 11.0879 12.9 12.8 12.9C14.5121 12.9 15.9 14.2879 15.9 16Z" stroke-width="1.2" stroke-linejoin="bevel" stroke="#151413"/>
+<path id="Detail 2" d="M25.5 9.5C27.2 11.5 28 13.7 28 16C28 18.3 27.2 20.5 25.5 22.5M23.6 11.7L25.5 9.5L28.2 10.6M23.6 20.3L25.5 22.5L28.2 21.4" stroke-width="1.2" stroke-linejoin="bevel" stroke="#151413"/>
+</g>
+</svg>

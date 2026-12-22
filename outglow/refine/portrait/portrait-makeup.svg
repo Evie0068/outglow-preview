@@ -1,0 +1,17 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g transform="translate(3.5556 3.5556)">
+<path d="M12.4443 0C19.3171 6.59709e-05 24.8886 5.57155 24.8887 12.4443C24.8887 12.781 24.8749 13.1145 24.8486 13.4443H23.6416C23.6706 13.1148 23.6885 12.7814 23.6885 12.4443C23.6884 6.23429 18.6544 1.20026 12.4443 1.2002C6.23429 1.20025 1.20025 6.23429 1.2002 12.4443C1.2002 18.6544 6.23425 23.6884 12.4443 23.6885C15.5116 23.6884 18.2908 22.4591 20.3193 20.4678V22.0781C18.174 23.8339 15.4328 24.8886 12.4443 24.8887C5.57151 24.8886 0 19.3172 0 12.4443C5.8756e-05 5.57155 5.57155 5.87572e-05 12.4443 0Z" fill="#151413"/>
+</g>
+<path d="M13 11.5556V16" stroke="#151413" stroke-width="1.2"/>
+<path d="M19.2222 11.5556V16" stroke="#151413" stroke-width="1.2"/>
+<path d="M20.3997 19.1112C17.9698 21.5411 14.0301 21.5411 11.6002 19.1112" stroke="#151413" stroke-width="1.2"/>
+<g transform="translate(23 18)">
+<path d="M6.25 1.25L4.375 3.75V10H1.875V3.75L0 1.25L0.625 0H5.625L6.25 1.25Z" fill="url(#portrait-makeup-brush-grad)"/>
+</g>
+<defs>
+<linearGradient id="portrait-makeup-brush-grad" x1="-0.0914378" y1="-2.5" x2="11.9623" y2="5.6665" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="1" stop-color="#4C4C4C" stop-opacity="0.3"/>
+</linearGradient>
+</defs>
+</svg>

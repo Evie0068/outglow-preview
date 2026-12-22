@@ -1,0 +1,7 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="32*32/AI_Shape">
+<path id="Contour" d="M10 4C12.8 10.5 12.5 14.9 9.2 20.45C7.96667 22.6833 7.38333 25.2 7.45 28M20 4C17.2 10.5 17.5 14.9 20.8 20.45C22.0333 22.6833 22.6167 25.2 22.55 28" stroke-width="1.2" stroke-linejoin="bevel" stroke="#151413"/>
+<path id="Detail 1" d="M25 4.9C25.6662 7.6675 26.3325 8.33375 29.1 9C26.3325 9.66625 25.6662 10.3325 25 13.1C24.3337 10.3325 23.6675 9.66625 20.9 9C23.6675 8.33375 24.3337 7.6675 25 4.9Z" fill="#151413"/>
+<path id="Detail 2" d="M8.55 22.15C12.85 24.7167 17.15 24.7167 21.45 22.15" stroke-width="1.2" stroke-linejoin="bevel" stroke="#151413"/>
+</g>
+</svg>

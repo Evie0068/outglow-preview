@@ -1,0 +1,9 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="345" height="56" viewBox="0 0 345 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Frame 2147240380">
+<mask id="path-1-inside-1_0_62" fill="white">
+<path d="M0 0H345V56H0V0Z"/>
+</mask>
+<path d="M0 0V0.5H345V0V-0.5H0V0ZM345 56V55.5H0V56V56.5H345V56Z" fill="#D9D6D3" mask="url(#path-1-inside-1_0_62)"/>
+<path id="tag_date_choose" d="M12 28L3 33.6292L3 22.3708L12 28Z" fill="#DB3F09"/>
+</g>
+</svg>

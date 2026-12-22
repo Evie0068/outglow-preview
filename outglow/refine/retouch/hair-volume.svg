@@ -1,0 +1,7 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="32*32/Hair_Volume">
+<path id="Contour" d="M6.5 25.5C6.5 16.5 10.6 12.2 16 12.2C21.4 12.2 25.5 16.5 25.5 25.5" stroke-width="1.2" stroke-linejoin="bevel" stroke="#151413"/>
+<path id="Detail 1" d="M10.5 25.5C10.5 19.4 12.8 16.5 16 16.5C19.2 16.5 21.5 19.4 21.5 25.5" stroke-width="1.2" stroke-linejoin="bevel" stroke="#151413"/>
+<path id="Detail 2" d="M16 4.8V9.8M13.8 7L16 4.8L18.2 7M9 7.8L10.8 10.6M23 7.8L21.2 10.6" stroke-width="1.2" stroke-linejoin="bevel" stroke="#151413"/>
+</g>
+</svg>

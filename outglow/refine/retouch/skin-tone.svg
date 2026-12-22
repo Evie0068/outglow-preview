@@ -1,0 +1,6 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="32*32/Skin_Tone">
+<path id="Contour" d="M16 5.5C13.5 9.6 9.5 14.2 9.5 18.6C9.5 22.4 12.4 25.5 16 25.5C19.6 25.5 22.5 22.4 22.5 18.6C22.5 14.2 18.5 9.6 16 5.5Z" stroke-width="1.2" stroke-linejoin="bevel" stroke="#151413"/>
+<path id="Detail 1" d="M16 9.5V25.5M16 14.5L21.2 19.7M16 19.5L19.9 23.4" stroke-width="1.2" stroke-linejoin="bevel" stroke="#151413"/>
+</g>
+</svg>

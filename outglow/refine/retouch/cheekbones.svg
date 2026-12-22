@@ -1,0 +1,6 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="32*32/Cheekbones">
+<path id="Contour" d="M16 4.5C10.4 4.5 7 8.6 7 14.35C7 20.25 9.95 24.05 13.2 26.55C15.0667 27.9833 16.9333 27.9833 18.8 26.55C22.05 24.05 25 20.25 25 14.35C25 8.6 21.6 4.5 16 4.5Z" stroke-width="1.2" stroke-linejoin="bevel" stroke="#151413"/>
+<path id="Detail 1" d="M10 18.75C10.45 16.75 11.8 15.75 14.15 15.75M22 18.75C21.55 16.75 20.2 15.75 17.85 15.75" stroke-width="1.2" stroke-linejoin="bevel" stroke="#151413"/>
+</g>
+</svg>

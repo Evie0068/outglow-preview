@@ -1,0 +1,12 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g transform="translate(3.5556 3.5556)">
+<rect x="0.6" y="0.6" width="17.1961" height="17.1961" rx="8.59805" fill="url(#portrait-skin-grad)" stroke="#151413" stroke-width="1.2"/>
+<path d="M18.0801 6.80762C22.0014 7.85978 24.8895 11.4373 24.8897 15.6904L24.877 16.1631C24.6309 21.0231 20.6125 24.8883 15.6914 24.8887L15.2178 24.876C11.1742 24.6709 7.82056 21.8549 6.80765 18.0801C7.2406 18.1963 7.68594 18.2809 8.14163 18.333C9.23303 21.4516 12.2004 23.6885 15.6914 23.6885C20.1083 23.6881 23.6894 20.1073 23.6895 15.6904C23.6893 12.1996 21.4515 9.23294 18.333 8.1416C18.2809 7.68591 18.1963 7.24058 18.0801 6.80762Z" fill="#151413"/>
+</g>
+<defs>
+<linearGradient id="portrait-skin-grad" x1="2.70531" y1="2.70531" x2="25.971" y2="23.8067" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="1" stop-color="#4C4C4C" stop-opacity="0"/>
+</linearGradient>
+</defs>
+</svg>
