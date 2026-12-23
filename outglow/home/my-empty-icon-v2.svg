@@ -1,0 +1,35 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="93.0853" height="84.0977" viewBox="0 0 93.0853 84.0977" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="&#232;&#129;&#148;&#230;&#156;&#186;&#230;&#139;&#141;&#230;&#145;&#132;&#233;&#161;&#185;&#231;&#155;&#174;&#228;&#184;&#186;&#231;&#169;&#186;">
+<foreignObject x="0.19377" y="0.19378" width="85.6728" height="65.0931"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(1.77px);clip-path:url(#bgblur_0_0_27_clip_path);height:100%;width:100%"></div></foreignObject><g id="Rectangle 514" data-figma-bg-blur-radius="3.54797">
+<rect x="3.74174" y="3.74175" width="78.5768" height="57.9972" rx="2.7392" fill="#9D9D9D" fill-opacity="0.15"/>
+<rect x="3.95489" y="3.9549" width="78.1505" height="57.5709" rx="2.52605" stroke-width="0.426306" stroke="url(#paint0_radial_0_27)" stroke-opacity="0.55"/>
+</g>
+<foreignObject x="46.5518" y="2.89802" width="34.0059" height="34.0059"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(5.61px);clip-path:url(#bgblur_1_0_27_clip_path);height:100%;width:100%"></div></foreignObject><circle id="Ellipse 2" opacity="0.55" data-figma-bg-blur-radius="11.2253" cx="63.5548" cy="19.901" r="5.77771" fill="white" fill-opacity="0.8"/>
+<foreignObject x="46.5518" y="2.89802" width="34.0059" height="34.0059"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(5.61px);clip-path:url(#bgblur_2_0_27_clip_path);height:100%;width:100%"></div></foreignObject><path id="Polygon 2" opacity="0.8" data-figma-bg-blur-radius="11.2253" d="M33.5471 27.0955C34.6151 25.2064 37.2852 25.2064 38.3533 27.0955L55.4753 57.3786C56.5433 59.2676 55.2083 61.6289 53.0722 61.6289H18.8282C16.6921 61.6289 15.357 59.2676 16.4251 57.3786L33.5471 27.0955Z" fill="url(#paint1_linear_0_27)" fill-opacity="0.7"/>
+<g id="Frame 1321317187">
+<foreignObject x="57.2525" y="29.6479" width="43.419" height="43.419"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(3.79px);clip-path:url(#bgblur_3_0_27_clip_path);height:100%;width:100%"></div></foreignObject><g id="Ellipse 3" data-figma-bg-blur-radius="7.58622">
+<circle cx="78.962" cy="51.3574" r="14.1233" fill="#939393" fill-opacity="0.19"/>
+<circle cx="78.962" cy="51.3574" r="13.9215" stroke-width="0.403522" stroke="url(#paint2_radial_0_27)" stroke-opacity="0.6"/>
+</g>
+<path id="+" d="M73.3127 52.5565C73.2418 52.5565 73.1843 52.4991 73.1843 52.4281V50.2757C73.1843 50.2048 73.2418 50.1473 73.3127 50.1473H84.6113C84.6822 50.1473 84.7397 50.2048 84.7397 50.2757V52.4281C84.7397 52.4991 84.6822 52.5565 84.6113 52.5565H73.3127ZM77.8912 57.1351C77.8203 57.1351 77.7628 57.0776 77.7628 57.0067V45.7081C77.7628 45.6372 77.8203 45.5797 77.8912 45.5797H80.0436C80.1146 45.5797 80.172 45.6372 80.172 45.7081V57.0067C80.172 57.0776 80.1146 57.1351 80.0436 57.1351H77.8912Z" fill="#E4E4E4" fill-opacity="0.7"/>
+</g>
+</g>
+<defs>
+<clipPath id="bgblur_0_0_27_clip_path" transform="translate(-0.19377 -0.19378)"><rect x="3.74174" y="3.74175" width="78.5768" height="57.9972" rx="2.7392"/>
+</clipPath><clipPath id="bgblur_1_0_27_clip_path" transform="translate(-46.5518 -2.89802)"><circle cx="63.5548" cy="19.901" r="5.77771"/>
+</clipPath><clipPath id="bgblur_2_0_27_clip_path" transform="translate(-46.5518 -2.89802)"><path d="M33.5471 27.0955C34.6151 25.2064 37.2852 25.2064 38.3533 27.0955L55.4753 57.3786C56.5433 59.2676 55.2083 61.6289 53.0722 61.6289H18.8282C16.6921 61.6289 15.357 59.2676 16.4251 57.3786L33.5471 27.0955Z"/>
+</clipPath><clipPath id="bgblur_3_0_27_clip_path" transform="translate(-57.2525 -29.6479)"><circle cx="78.962" cy="51.3574" r="14.1233"/>
+</clipPath><radialGradient id="paint0_radial_0_27" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(43.2142 5.24713) rotate(90) scale(43.1756 46.8186)">
+<stop stop-color="white"/>
+<stop offset="1" stop-color="white" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="paint1_linear_0_27" x1="35.9502" y1="7.70361" x2="35.9502" y2="61.6289" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="1" stop-color="white" stop-opacity="0"/>
+</linearGradient>
+<radialGradient id="paint2_radial_0_27" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(78.962 38.3949) rotate(90) scale(20.7013)">
+<stop stop-color="#E4E4E4"/>
+<stop offset="1" stop-color="#E4E4E4" stop-opacity="0"/>
+</radialGradient>
+</defs>
+</svg>
